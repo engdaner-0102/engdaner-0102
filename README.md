@@ -1,4 +1,16 @@
-## Hi there 👋
+# Hi, I'm Daner Diyar Ali
+
+## About Me
+First-year Software and Informatics Engineering student
+at Salahaddin University-Erbil.
+
+## Skills
+- Java
+- Python (Beginner)
+- Problem-solving
+
+## Contact
+- Email: daner.diyar@outlook.com
 
 <!--
 **engdaner-0102/engdaner-0102** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
